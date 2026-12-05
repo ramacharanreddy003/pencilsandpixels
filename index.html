@@ -1690,7 +1690,7 @@
                     <!-- <img alt="Art Gallery"
                         src="https://res.cloudinary.com/dqd1b9zru/image/upload/v1786103094/IMG20260627191402_web_xzif0l.jpg" /> -->
                     <img src="https://res.cloudinary.com/dqd1b9zru/image/upload/v1791362810/IMG_20261007_141403_uuguz4.jpg"
-                        alt="Featured pencil art from the Pencils & Pixels gallery" loading="lazy">
+                        alt="Pencil art from the Pencils & Pixels gallery" loading="lazy">
 
                     <div class="gallery-title">
                         <div>🎨 Art Gallery</div>
@@ -1703,7 +1703,7 @@
                 <div class="gallery-card" onclick="showGallery('photography')" role="button" tabindex="0">
 
                     <img src="https://res.cloudinary.com/dqd1b9zru/image/upload/v1786103018/f1gwjd_web_qfjyzn.jpg"
-                        alt="Featured nature photograph from the Pencils & Pixels gallery" loading="lazy" />
+                        alt="Nature photograph from the Pencils & Pixels gallery" loading="lazy" />
 
                     <div class="gallery-title">
                         <div>📷 Photography Gallery</div>
@@ -2407,6 +2407,12 @@
                     </button>
                 </div>
 
+                <div>
+                    <img src="https://res.cloudinary.com/dqd1b9zru/image/upload/v1796467843/IMG20261129133209_yoqwbo.jpg" alt="flower" loading="lazy" onclick="openViewer(this)" style="cursor: zoom-in;">
+                    <a href="https://res.cloudinary.com/dqd1b9zru/image/upload/fl_attachment/v1796467843/IMG20261129133209_yoqwbo.jpg">Download</a>
+                    <br>
+                    <button class="share-btn" onclick="shareImage(this)"><i class="bi bi-share"></i>Share</button>
+                </div>
 
                 <div>
                     <img alt="Temple photograph" loading="lazy"
@@ -3732,7 +3738,7 @@
         ================================================== */
 
         history.replaceState(
-            { gallery: 'home' },
+            {gallery: 'home'},
             '',
             window.location.href
         );
@@ -3771,7 +3777,7 @@
 
                 // Add browser history
                 history.pushState(
-                    { gallery: type },
+                    {gallery: type},
                     '',
                     '#gallery-view'
                 );
@@ -4284,12 +4290,12 @@
                 const file = new File(
                     [blob],
                     `${title.replace(/[^a-z0-9]/gi, "_")}.${extension}`,
-                    { type: blob.type || "image/jpeg" }
+                    {type: blob.type || "image/jpeg"}
                 );
 
                 if (
                     navigator.canShare &&
-                    navigator.canShare({ files: [file] })
+                    navigator.canShare({files: [file]})
                 ) {
                     await navigator.share({
                         title: title,
